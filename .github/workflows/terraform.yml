@@ -14,19 +14,19 @@ permissions:
 
 jobs:
   role-validation:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: OIDC Role Module
     with:
       working-directory: modules/role
 
   remote-state-validation:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: Remote State Module
     with:
       working-directory: modules/remote_state
 
   provider-validation:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: Provider Module
     with:
       working-directory: modules/provider
